@@ -1,0 +1,1307 @@
+[
+  {
+    "event_starttime": "2024-05-10T00:10:00",
+    "event_peaktime": "2024-05-10T00:13:00",
+    "event_endtime": "2024-05-10T00:22:00",
+    "fl_goescls": "M1.3",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T00:10:00",
+    "event_peaktime": "2024-05-10T00:18:00",
+    "event_endtime": "2024-05-10T00:22:00",
+    "fl_goescls": "M1.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T02:03:00",
+    "event_peaktime": "2024-05-10T02:09:00",
+    "event_endtime": "2024-05-10T02:16:00",
+    "fl_goescls": "C9.8",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T02:03:00",
+    "event_peaktime": "2024-05-10T02:09:00",
+    "event_endtime": "2024-05-10T02:16:00",
+    "fl_goescls": "C9.8",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T03:03:00",
+    "event_peaktime": "2024-05-10T03:10:00",
+    "event_endtime": "2024-05-10T03:15:00",
+    "fl_goescls": "C8.0",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T03:03:00",
+    "event_peaktime": "2024-05-10T03:10:00",
+    "event_endtime": "2024-05-10T03:15:00",
+    "fl_goescls": "C8.0",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T03:15:00",
+    "event_peaktime": "2024-05-10T03:29:00",
+    "event_endtime": "2024-05-10T03:40:00",
+    "fl_goescls": "M1.4",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T03:15:00",
+    "event_peaktime": "2024-05-10T03:29:00",
+    "event_endtime": "2024-05-10T03:46:32",
+    "fl_goescls": "M1.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T06:14:00",
+    "event_peaktime": "2024-05-10T06:24:00",
+    "event_endtime": "2024-05-10T06:27:00",
+    "fl_goescls": "M1.3",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T06:14:00",
+    "event_peaktime": "2024-05-10T06:24:00",
+    "event_endtime": "2024-05-10T06:27:00",
+    "fl_goescls": "M1.4",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T06:27:00",
+    "event_peaktime": "2024-05-10T06:54:00",
+    "event_endtime": "2024-05-10T07:06:00",
+    "fl_goescls": "X3.9",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T06:27:00",
+    "event_peaktime": "2024-05-10T06:54:00",
+    "event_endtime": "2024-05-10T07:13:19",
+    "fl_goescls": "X4.0",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T10:10:00",
+    "event_peaktime": "2024-05-10T10:14:00",
+    "event_endtime": "2024-05-10T10:19:00",
+    "fl_goescls": "M2.2",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T10:10:00",
+    "event_peaktime": "2024-05-10T10:14:00",
+    "event_endtime": "2024-05-10T10:19:00",
+    "fl_goescls": "M2.2",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T13:58:00",
+    "event_peaktime": "2024-05-10T14:11:00",
+    "event_endtime": "2024-05-10T14:23:00",
+    "fl_goescls": "M5.9",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T13:58:00",
+    "event_peaktime": "2024-05-10T14:11:00",
+    "event_endtime": "2024-05-10T14:28:23",
+    "fl_goescls": "M6.0",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T15:41:00",
+    "event_peaktime": "2024-05-10T15:51:00",
+    "event_endtime": "2024-05-10T16:10:24",
+    "fl_goescls": "C7.3",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T15:59:00",
+    "event_peaktime": "2024-05-10T16:08:00",
+    "event_endtime": "2024-05-10T16:12:00",
+    "fl_goescls": "C6.9",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T15:59:00",
+    "event_peaktime": "2024-05-10T16:08:00",
+    "event_endtime": "2024-05-10T16:12:00",
+    "fl_goescls": "C6.9",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T15:41:00",
+    "event_peaktime": "2024-05-10T15:51:00",
+    "event_endtime": "2024-05-10T16:10:24",
+    "fl_goescls": "C7.3",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T15:59:00",
+    "event_peaktime": "2024-05-10T16:08:00",
+    "event_endtime": "2024-05-10T16:12:00",
+    "fl_goescls": "C6.9",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T15:59:00",
+    "event_peaktime": "2024-05-10T16:08:00",
+    "event_endtime": "2024-05-10T16:12:00",
+    "fl_goescls": "C6.9",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T18:15:00",
+    "event_peaktime": "2024-05-10T18:25:00",
+    "event_endtime": "2024-05-10T18:26:00",
+    "fl_goescls": "C9.1",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T18:15:00",
+    "event_peaktime": "2024-05-10T18:25:00",
+    "event_endtime": "2024-05-10T18:26:00",
+    "fl_goescls": "C9.1",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T18:26:00",
+    "event_peaktime": "2024-05-10T18:32:00",
+    "event_endtime": "2024-05-10T18:38:00",
+    "fl_goescls": "M1.1",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T18:26:00",
+    "event_peaktime": "2024-05-10T18:32:00",
+    "event_endtime": "2024-05-10T18:38:00",
+    "fl_goescls": "M1.1",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T18:38:00",
+    "event_peaktime": "2024-05-10T18:48:00",
+    "event_endtime": "2024-05-10T18:57:00",
+    "fl_goescls": "M1.7",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T18:38:00",
+    "event_peaktime": "2024-05-10T18:48:00",
+    "event_endtime": "2024-05-10T19:07:19",
+    "fl_goescls": "M1.8",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T18:57:00",
+    "event_peaktime": "2024-05-10T19:05:00",
+    "event_endtime": "2024-05-10T19:10:00",
+    "fl_goescls": "M2.0",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T18:57:00",
+    "event_peaktime": "2024-05-10T19:05:00",
+    "event_endtime": "2024-05-10T19:10:00",
+    "fl_goescls": "M2.0",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T19:35:00",
+    "event_peaktime": "2024-05-10T19:53:00",
+    "event_endtime": "2024-05-10T19:56:00",
+    "fl_goescls": "M1.1",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T19:35:00",
+    "event_peaktime": "2024-05-10T19:53:00",
+    "event_endtime": "2024-05-10T19:56:00",
+    "fl_goescls": "M1.1",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T19:56:00",
+    "event_peaktime": "2024-05-10T20:03:00",
+    "event_endtime": "2024-05-10T20:18:00",
+    "fl_goescls": "M1.9",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T19:56:00",
+    "event_peaktime": "2024-05-10T20:03:00",
+    "event_endtime": "2024-05-10T20:19:21",
+    "fl_goescls": "M1.9",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T19:56:00",
+    "event_peaktime": "2024-05-10T20:03:00",
+    "event_endtime": "2024-05-10T20:18:00",
+    "fl_goescls": "M1.9",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T19:56:00",
+    "event_peaktime": "2024-05-10T20:03:00",
+    "event_endtime": "2024-05-10T20:19:21",
+    "fl_goescls": "M1.9",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T20:59:00",
+    "event_peaktime": "2024-05-10T21:08:00",
+    "event_endtime": "2024-05-10T21:12:00",
+    "fl_goescls": "M3.8",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-10T20:59:00",
+    "event_peaktime": "2024-05-10T21:08:00",
+    "event_endtime": "2024-05-10T21:12:00",
+    "fl_goescls": "M3.8",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T01:10:00",
+    "event_peaktime": "2024-05-11T01:23:00",
+    "event_endtime": "2024-05-11T01:39:00",
+    "fl_goescls": "X5.8",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T01:10:00",
+    "event_peaktime": "2024-05-11T01:23:00",
+    "event_endtime": "2024-05-11T01:39:00",
+    "fl_goescls": "X5.8",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T04:28:00",
+    "event_peaktime": "2024-05-11T04:40:00",
+    "event_endtime": "2024-05-11T04:51:00",
+    "fl_goescls": "M1.4",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T10:03:00",
+    "event_peaktime": "2024-05-11T10:18:00",
+    "event_endtime": "2024-05-11T10:34:00",
+    "fl_goescls": "M3.1",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T10:03:00",
+    "event_peaktime": "2024-05-11T10:18:00",
+    "event_endtime": "2024-05-11T10:34:16",
+    "fl_goescls": "M3.1",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T10:53:00",
+    "event_peaktime": "2024-05-11T10:56:00",
+    "event_endtime": "2024-05-11T11:00:00",
+    "fl_goescls": "M1.6",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T10:53:00",
+    "event_peaktime": "2024-05-11T10:56:00",
+    "event_endtime": "2024-05-11T11:00:00",
+    "fl_goescls": "M1.6",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T11:15:00",
+    "event_peaktime": "2024-05-11T11:44:00",
+    "event_endtime": "2024-05-11T12:01:20",
+    "fl_goescls": "X1.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T11:15:00",
+    "event_peaktime": "2024-05-11T11:44:00",
+    "event_endtime": "2024-05-11T12:05:00",
+    "fl_goescls": "X1.5",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T11:15:00",
+    "event_peaktime": "2024-05-11T11:44:00",
+    "event_endtime": "2024-05-11T12:01:20",
+    "fl_goescls": "X1.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T11:15:00",
+    "event_peaktime": "2024-05-11T11:44:00",
+    "event_endtime": "2024-05-11T12:05:00",
+    "fl_goescls": "X1.5",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T13:45:00",
+    "event_peaktime": "2024-05-11T13:49:00",
+    "event_endtime": "2024-05-11T14:07:18",
+    "fl_goescls": "M1.8",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T13:45:00",
+    "event_peaktime": "2024-05-11T13:49:00",
+    "event_endtime": "2024-05-11T14:08:00",
+    "fl_goescls": "M1.7",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T14:46:00",
+    "event_peaktime": "2024-05-11T15:25:00",
+    "event_endtime": "2024-05-11T15:43:20",
+    "fl_goescls": "M8.9",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T14:46:00",
+    "event_peaktime": "2024-05-11T15:25:00",
+    "event_endtime": "2024-05-11T15:52:00",
+    "fl_goescls": "M8.8",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T16:24:00",
+    "event_peaktime": "2024-05-11T16:43:00",
+    "event_endtime": "2024-05-11T17:35:00",
+    "fl_goescls": "M3.0",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T19:41:00",
+    "event_peaktime": "2024-05-11T19:47:00",
+    "event_endtime": "2024-05-11T19:56:00",
+    "fl_goescls": "C7.1",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T19:41:00",
+    "event_peaktime": "2024-05-11T19:47:00",
+    "event_endtime": "2024-05-11T19:56:00",
+    "fl_goescls": "C7.1",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T20:32:00",
+    "event_peaktime": "2024-05-11T20:41:00",
+    "event_endtime": "2024-05-11T20:47:00",
+    "fl_goescls": "M1.2",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T20:32:00",
+    "event_peaktime": "2024-05-11T20:41:00",
+    "event_endtime": "2024-05-11T20:47:00",
+    "fl_goescls": "M1.2",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T20:59:00",
+    "event_peaktime": "2024-05-11T21:07:00",
+    "event_endtime": "2024-05-11T21:19:00",
+    "fl_goescls": "C9.4",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T20:59:00",
+    "event_peaktime": "2024-05-11T21:07:00",
+    "event_endtime": "2024-05-11T21:25:23",
+    "fl_goescls": "C9.4",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T21:52:00",
+    "event_peaktime": "2024-05-11T21:58:00",
+    "event_endtime": "2024-05-11T22:08:00",
+    "fl_goescls": "C7.8",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T21:52:00",
+    "event_peaktime": "2024-05-11T21:58:00",
+    "event_endtime": "2024-05-11T22:08:00",
+    "fl_goescls": "C7.8",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T23:25:00",
+    "event_peaktime": "2024-05-11T23:29:00",
+    "event_endtime": "2024-05-11T23:34:00",
+    "fl_goescls": "C6.6",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-11T23:25:00",
+    "event_peaktime": "2024-05-11T23:29:00",
+    "event_endtime": "2024-05-11T23:34:00",
+    "fl_goescls": "C6.6",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T00:20:00",
+    "event_peaktime": "2024-05-12T00:28:00",
+    "event_endtime": "2024-05-12T00:32:00",
+    "fl_goescls": "C6.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T00:20:00",
+    "event_peaktime": "2024-05-12T00:28:00",
+    "event_endtime": "2024-05-12T00:32:00",
+    "fl_goescls": "C6.4",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T00:41:00",
+    "event_peaktime": "2024-05-12T00:45:00",
+    "event_endtime": "2024-05-12T00:52:00",
+    "fl_goescls": "M3.2",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T00:41:00",
+    "event_peaktime": "2024-05-12T00:45:00",
+    "event_endtime": "2024-05-12T00:52:00",
+    "fl_goescls": "M3.2",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T01:30:00",
+    "event_peaktime": "2024-05-12T01:54:00",
+    "event_endtime": "2024-05-12T01:54:00",
+    "fl_goescls": "C6.8",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T05:37:00",
+    "event_peaktime": "2024-05-12T05:52:00",
+    "event_endtime": "2024-05-12T06:06:00",
+    "fl_goescls": "M2.4",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T05:37:00",
+    "event_peaktime": "2024-05-12T05:52:00",
+    "event_endtime": "2024-05-12T06:10:24",
+    "fl_goescls": "M2.4",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T10:14:00",
+    "event_peaktime": "2024-05-12T10:22:00",
+    "event_endtime": "2024-05-12T10:32:00",
+    "fl_goescls": "C9.2",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T10:14:00",
+    "event_peaktime": "2024-05-12T10:22:00",
+    "event_endtime": "2024-05-12T10:32:00",
+    "fl_goescls": "C9.2",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T12:27:00",
+    "event_peaktime": "2024-05-12T12:41:00",
+    "event_endtime": "2024-05-12T12:54:00",
+    "fl_goescls": "M1.6",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T12:27:00",
+    "event_peaktime": "2024-05-12T12:41:00",
+    "event_endtime": "2024-05-12T13:01:18",
+    "fl_goescls": "M1.7",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T13:40:00",
+    "event_peaktime": "2024-05-12T13:47:00",
+    "event_endtime": "2024-05-12T13:49:00",
+    "fl_goescls": "M1.0",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T13:40:00",
+    "event_peaktime": "2024-05-12T13:47:00",
+    "event_endtime": "2024-05-12T13:49:00",
+    "fl_goescls": "M1.0",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T13:49:00",
+    "event_peaktime": "2024-05-12T13:56:00",
+    "event_endtime": "2024-05-12T14:08:00",
+    "fl_goescls": "M1.5",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T13:49:00",
+    "event_peaktime": "2024-05-12T13:56:00",
+    "event_endtime": "2024-05-12T14:13:15",
+    "fl_goescls": "M1.6",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T15:19:00",
+    "event_peaktime": "2024-05-12T15:26:00",
+    "event_endtime": "2024-05-12T15:37:00",
+    "fl_goescls": "C7.0",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T15:19:00",
+    "event_peaktime": "2024-05-12T15:31:00",
+    "event_endtime": "2024-05-12T15:37:00",
+    "fl_goescls": "C7.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T15:41:00",
+    "event_peaktime": "2024-05-12T15:44:00",
+    "event_endtime": "2024-05-12T15:49:00",
+    "fl_goescls": "C7.3",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T15:41:00",
+    "event_peaktime": "2024-05-12T15:44:00",
+    "event_endtime": "2024-05-12T15:49:00",
+    "fl_goescls": "C7.3",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T16:11:00",
+    "event_peaktime": "2024-05-12T16:26:00",
+    "event_endtime": "2024-05-12T16:38:00",
+    "fl_goescls": "X1.0",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T16:11:00",
+    "event_peaktime": "2024-05-12T16:26:00",
+    "event_endtime": "2024-05-12T16:43:24",
+    "fl_goescls": "X1.0",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T20:17:00",
+    "event_peaktime": "2024-05-12T20:32:00",
+    "event_endtime": "2024-05-12T20:49:00",
+    "fl_goescls": "M4.8",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T20:17:00",
+    "event_peaktime": "2024-05-12T20:32:00",
+    "event_endtime": "2024-05-12T20:49:21",
+    "fl_goescls": "M4.9",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T22:01:00",
+    "event_peaktime": "2024-05-12T22:06:00",
+    "event_endtime": "2024-05-12T22:12:00",
+    "fl_goescls": "M1.1",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T22:01:00",
+    "event_peaktime": "2024-05-12T22:06:00",
+    "event_endtime": "2024-05-12T22:12:00",
+    "fl_goescls": "M1.1",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T22:14:00",
+    "event_peaktime": "2024-05-12T22:18:00",
+    "event_endtime": "2024-05-12T22:24:00",
+    "fl_goescls": "M1.1",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T22:14:00",
+    "event_peaktime": "2024-05-12T22:18:00",
+    "event_endtime": "2024-05-12T22:24:00",
+    "fl_goescls": "M1.1",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T23:00:00",
+    "event_peaktime": "2024-05-12T23:10:00",
+    "event_endtime": "2024-05-12T23:14:00",
+    "fl_goescls": "M1.0",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T23:00:00",
+    "event_peaktime": "2024-05-12T23:10:00",
+    "event_endtime": "2024-05-12T23:14:00",
+    "fl_goescls": "M1.0",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T23:27:00",
+    "event_peaktime": "2024-05-12T23:39:00",
+    "event_endtime": "2024-05-12T23:49:00",
+    "fl_goescls": "C9.5",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-12T23:27:00",
+    "event_peaktime": "2024-05-12T23:39:00",
+    "event_endtime": "2024-05-12T23:58:21",
+    "fl_goescls": "C9.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T00:25:00",
+    "event_peaktime": "2024-05-13T00:32:00",
+    "event_endtime": "2024-05-13T00:36:00",
+    "fl_goescls": "C6.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T00:25:00",
+    "event_peaktime": "2024-05-13T00:32:00",
+    "event_endtime": "2024-05-13T00:36:00",
+    "fl_goescls": "C6.4",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T01:06:00",
+    "event_peaktime": "2024-05-13T01:09:00",
+    "event_endtime": "2024-05-13T01:14:00",
+    "fl_goescls": "C9.4",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T01:06:00",
+    "event_peaktime": "2024-05-13T01:09:00",
+    "event_endtime": "2024-05-13T01:14:00",
+    "fl_goescls": "C9.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T01:23:00",
+    "event_peaktime": "2024-05-13T01:33:00",
+    "event_endtime": "2024-05-13T01:38:00",
+    "fl_goescls": "M1.2",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T01:23:00",
+    "event_peaktime": "2024-05-13T01:33:00",
+    "event_endtime": "2024-05-13T01:38:00",
+    "fl_goescls": "M1.3",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T02:41:00",
+    "event_peaktime": "2024-05-13T02:46:00",
+    "event_endtime": "2024-05-13T02:55:00",
+    "fl_goescls": "C5.8",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T02:41:00",
+    "event_peaktime": "2024-05-13T02:46:00",
+    "event_endtime": "2024-05-13T02:55:00",
+    "fl_goescls": "C5.8",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T04:00:00",
+    "event_peaktime": "2024-05-13T04:03:00",
+    "event_endtime": "2024-05-13T04:07:00",
+    "fl_goescls": "C5.0",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T04:00:00",
+    "event_peaktime": "2024-05-13T04:03:00",
+    "event_endtime": "2024-05-13T04:07:00",
+    "fl_goescls": "C5.0",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T05:44:00",
+    "event_peaktime": "2024-05-13T05:47:00",
+    "event_endtime": "2024-05-13T05:53:00",
+    "fl_goescls": "C5.3",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T05:44:00",
+    "event_peaktime": "2024-05-13T05:47:00",
+    "event_endtime": "2024-05-13T06:04:18",
+    "fl_goescls": "C5.3",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T05:53:00",
+    "event_peaktime": "2024-05-13T05:57:00",
+    "event_endtime": "2024-05-13T06:01:00",
+    "fl_goescls": "C5.3",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T05:53:00",
+    "event_peaktime": "2024-05-13T05:57:00",
+    "event_endtime": "2024-05-13T06:01:00",
+    "fl_goescls": "C5.3",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T07:21:00",
+    "event_peaktime": "2024-05-13T07:35:00",
+    "event_endtime": "2024-05-13T07:45:00",
+    "fl_goescls": "C6.4",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T07:21:00",
+    "event_peaktime": "2024-05-13T07:35:00",
+    "event_endtime": "2024-05-13T07:45:00",
+    "fl_goescls": "C6.4",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T08:06:00",
+    "event_peaktime": "2024-05-13T08:20:00",
+    "event_endtime": "2024-05-13T08:23:00",
+    "fl_goescls": "M1.2",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T08:06:00",
+    "event_peaktime": "2024-05-13T08:20:00",
+    "event_endtime": "2024-05-13T08:23:00",
+    "fl_goescls": "M1.2",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T08:23:00",
+    "event_peaktime": "2024-05-13T08:29:00",
+    "event_endtime": "2024-05-13T08:33:00",
+    "fl_goescls": "M1.4",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T08:23:00",
+    "event_peaktime": "2024-05-13T08:29:00",
+    "event_endtime": "2024-05-13T08:33:00",
+    "fl_goescls": "M1.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T08:47:00",
+    "event_peaktime": "2024-05-13T09:33:00",
+    "event_endtime": "2024-05-13T09:36:00",
+    "fl_goescls": "M5.0",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T08:48:00",
+    "event_peaktime": "2024-05-13T09:44:00",
+    "event_endtime": "2024-05-13T10:57:00",
+    "fl_goescls": "M6.6",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T08:48:00",
+    "event_peaktime": "2024-05-13T09:44:00",
+    "event_endtime": "2024-05-13T10:57:00",
+    "fl_goescls": "M6.6",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T09:36:00",
+    "event_peaktime": "2024-05-13T09:44:00",
+    "event_endtime": "2024-05-13T10:01:18",
+    "fl_goescls": "M6.7",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T12:56:00",
+    "event_peaktime": "2024-05-13T13:11:00",
+    "event_endtime": "2024-05-13T13:23:00",
+    "fl_goescls": "M3.7",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T12:56:00",
+    "event_peaktime": "2024-05-13T13:11:00",
+    "event_endtime": "2024-05-13T13:28:21",
+    "fl_goescls": "M3.7",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T17:32:00",
+    "event_peaktime": "2024-05-13T17:47:00",
+    "event_endtime": "2024-05-13T18:04:16",
+    "fl_goescls": "M1.1",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T17:32:00",
+    "event_peaktime": "2024-05-13T17:47:00",
+    "event_endtime": "2024-05-13T18:23:00",
+    "fl_goescls": "M1.0",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T18:37:00",
+    "event_peaktime": "2024-05-13T18:48:00",
+    "event_endtime": "2024-05-13T19:02:00",
+    "fl_goescls": "M1.1",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T21:48:00",
+    "event_peaktime": "2024-05-13T21:59:00",
+    "event_endtime": "2024-05-13T22:07:00",
+    "fl_goescls": "M1.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-13T21:48:00",
+    "event_peaktime": "2024-05-13T21:59:00",
+    "event_endtime": "2024-05-13T22:07:00",
+    "fl_goescls": "M1.5",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T01:23:00",
+    "event_peaktime": "2024-05-14T01:48:00",
+    "event_endtime": "2024-05-14T02:07:18",
+    "fl_goescls": "M2.6",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T02:03:00",
+    "event_peaktime": "2024-05-14T02:09:00",
+    "event_endtime": "2024-05-14T02:19:00",
+    "fl_goescls": "X1.7",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T02:03:00",
+    "event_peaktime": "2024-05-14T02:09:00",
+    "event_endtime": "2024-05-14T02:19:00",
+    "fl_goescls": "X1.7",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T04:27:00",
+    "event_peaktime": "2024-05-14T05:29:00",
+    "event_endtime": "2024-05-14T06:53:00",
+    "fl_goescls": "C6.9",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T07:52:00",
+    "event_peaktime": "2024-05-14T08:27:00",
+    "event_endtime": "2024-05-14T09:10:00",
+    "fl_goescls": "C8.2",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T07:52:00",
+    "event_peaktime": "2024-05-14T08:27:00",
+    "event_endtime": "2024-05-14T09:10:00",
+    "fl_goescls": "C8.2",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T09:24:00",
+    "event_peaktime": "2024-05-14T10:08:00",
+    "event_endtime": "2024-05-14T10:48:00",
+    "fl_goescls": "M1.2",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T12:40:00",
+    "event_peaktime": "2024-05-14T12:55:00",
+    "event_endtime": "2024-05-14T13:05:00",
+    "fl_goescls": "X1.2",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T12:40:00",
+    "event_peaktime": "2024-05-14T12:55:00",
+    "event_endtime": "2024-05-14T13:05:00",
+    "fl_goescls": "X1.2",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T15:16:00",
+    "event_peaktime": "2024-05-14T15:28:00",
+    "event_endtime": "2024-05-14T15:40:00",
+    "fl_goescls": "C9.6",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T15:16:00",
+    "event_peaktime": "2024-05-14T15:28:00",
+    "event_endtime": "2024-05-14T15:46:18",
+    "fl_goescls": "C9.7",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T16:46:00",
+    "event_peaktime": "2024-05-14T16:51:00",
+    "event_endtime": "2024-05-14T17:02:00",
+    "fl_goescls": "X8.7",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T16:46:00",
+    "event_peaktime": "2024-05-14T16:51:00",
+    "event_endtime": "2024-05-14T17:02:00",
+    "fl_goescls": "X8.7",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T17:25:00",
+    "event_peaktime": "2024-05-14T17:38:00",
+    "event_endtime": "2024-05-14T17:55:28",
+    "fl_goescls": "M4.5",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T17:25:00",
+    "event_peaktime": "2024-05-14T17:38:00",
+    "event_endtime": "2024-05-14T18:18:00",
+    "fl_goescls": "M4.4",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T19:44:00",
+    "event_peaktime": "2024-05-14T20:01:00",
+    "event_endtime": "2024-05-14T20:37:00",
+    "fl_goescls": "M1.3",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T19:44:00",
+    "event_peaktime": "2024-05-14T20:01:00",
+    "event_endtime": "2024-05-14T20:37:00",
+    "fl_goescls": "M1.3",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T23:02:00",
+    "event_peaktime": "2024-05-14T23:14:00",
+    "event_endtime": "2024-05-14T23:31:18",
+    "fl_goescls": "C7.2",
+    "obs_observatory": "SDO",
+    "frm_name": "SSW Latest Events",
+    "frm_inst": ""
+  },
+  {
+    "event_starttime": "2024-05-14T23:02:00",
+    "event_peaktime": "2024-05-14T23:14:00",
+    "event_endtime": "2024-05-14T23:39:00",
+    "fl_goescls": "C7.2",
+    "obs_observatory": "GOES",
+    "frm_name": "SWPC",
+    "frm_inst": ""
+  }
+]

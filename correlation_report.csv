@@ -1,0 +1,5 @@
+variable,pearson_r,pearson_p,spearman_r,spearman_p,n
+peak_counts,0.6425,0.0,0.8644,0.0,271
+duration_s,0.7138,0.0,0.5658,0.0,271
+snr,0.5817,0.0,0.7045,0.0,271
+background,0.3499,0.0,0.5096,0.0,271

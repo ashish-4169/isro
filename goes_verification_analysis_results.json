@@ -1,0 +1,215 @@
+{
+  "confusion_matrix": {
+    "GOES M/X Flares": {
+      "Matched in HEL1OS": 55,
+      "Missed (Spacecraft in Shadow)": 0,
+      "Missed (Partial Orbit Coverage)": 0,
+      "Missed (Sub-threshold in HEL1OS)": 8,
+      "Total": 63
+    },
+    "HEL1OS Detections": {
+      "Matched GOES M/X": 37,
+      "Matched GOES C-Class": 0,
+      "Matched GOES B-Class": 0,
+      "Microflare / HEL1OS Only": 33,
+      "Total": 88
+    }
+  },
+  "missed_goes_analysis": [
+    {
+      "goes_class": "M1.3",
+      "goes_peak_utc": "2024-05-10 06:24:00",
+      "date": "20240510",
+      "duration_s": 780.0,
+      "samples_covered": 781,
+      "coverage_pct": 100.12820512820512,
+      "peak_visible": true,
+      "reason": "Visible but Sub-threshold"
+    },
+    {
+      "goes_class": "M1.4",
+      "goes_peak_utc": "2024-05-10 06:24:00",
+      "date": "20240510",
+      "duration_s": 780.0,
+      "samples_covered": 781,
+      "coverage_pct": 100.12820512820512,
+      "peak_visible": true,
+      "reason": "Visible but Sub-threshold"
+    },
+    {
+      "goes_class": "M3.0",
+      "goes_peak_utc": "2024-05-11 16:43:00",
+      "date": "20240511",
+      "duration_s": 4260.0,
+      "samples_covered": 4261,
+      "coverage_pct": 100.02347417840376,
+      "peak_visible": true,
+      "reason": "Visible but Sub-threshold"
+    },
+    {
+      "goes_class": "M1.2",
+      "goes_peak_utc": "2024-05-14 10:08:00",
+      "date": "20240514",
+      "duration_s": 5040.0,
+      "samples_covered": 5041,
+      "coverage_pct": 100.01984126984127,
+      "peak_visible": true,
+      "reason": "Visible but Sub-threshold"
+    },
+    {
+      "goes_class": "X1.2",
+      "goes_peak_utc": "2024-05-14 12:55:00",
+      "date": "20240514",
+      "duration_s": 1500.0,
+      "samples_covered": 1501,
+      "coverage_pct": 100.06666666666666,
+      "peak_visible": true,
+      "reason": "Visible but Sub-threshold"
+    },
+    {
+      "goes_class": "M4.5",
+      "goes_peak_utc": "2024-05-14 17:38:00",
+      "date": "20240514",
+      "duration_s": 1828.0,
+      "samples_covered": 1829,
+      "coverage_pct": 100.054704595186,
+      "peak_visible": true,
+      "reason": "Visible but Sub-threshold"
+    },
+    {
+      "goes_class": "M4.4",
+      "goes_peak_utc": "2024-05-14 17:38:00",
+      "date": "20240514",
+      "duration_s": 3180.0,
+      "samples_covered": 3181,
+      "coverage_pct": 100.0314465408805,
+      "peak_visible": true,
+      "reason": "Visible but Sub-threshold"
+    },
+    {
+      "goes_class": "M1.3",
+      "goes_peak_utc": "2024-05-14 20:01:00",
+      "date": "20240514",
+      "duration_s": 3180.0,
+      "samples_covered": 3181,
+      "coverage_pct": 100.0314465408805,
+      "peak_visible": true,
+      "reason": "Visible but Sub-threshold"
+    }
+  ],
+  "unmatched_helios_counts": {
+    "Microflare / HEL1OS Only": 33
+  },
+  "unmatched_helios_samples": [
+    {
+      "helios_date": 20240510,
+      "helios_event_id": 3,
+      "helios_peak_utc": "2024-05-10 00:38:11",
+      "helios_net_peak": 121.8,
+      "helios_snr": 111.18767917354872,
+      "helios_class": "MODERATE",
+      "goes_class_assoc": "None",
+      "goes_diff_min": NaN,
+      "category": "Microflare / HEL1OS Only"
+    },
+    {
+      "helios_date": 20240510,
+      "helios_event_id": 7,
+      "helios_peak_utc": "2024-05-10 02:27:12",
+      "helios_net_peak": 320.8,
+      "helios_snr": 292.84899407942885,
+      "helios_class": "STRONG",
+      "goes_class_assoc": "None",
+      "goes_diff_min": NaN,
+      "category": "Microflare / HEL1OS Only"
+    },
+    {
+      "helios_date": 20240510,
+      "helios_event_id": 10,
+      "helios_peak_utc": "2024-05-10 04:05:07",
+      "helios_net_peak": 119.7,
+      "helios_snr": 104.9838449110514,
+      "helios_class": "MODERATE",
+      "goes_class_assoc": "None",
+      "goes_diff_min": NaN,
+      "category": "Microflare / HEL1OS Only"
+    },
+    {
+      "helios_date": 20240510,
+      "helios_event_id": 14,
+      "helios_peak_utc": "2024-05-10 09:18:20",
+      "helios_net_peak": 221.0,
+      "helios_snr": 83.53014853503922,
+      "helios_class": "STRONG",
+      "goes_class_assoc": "None",
+      "goes_diff_min": NaN,
+      "category": "Microflare / HEL1OS Only"
+    },
+    {
+      "helios_date": 20240510,
+      "helios_event_id": 17,
+      "helios_peak_utc": "2024-05-10 10:47:37",
+      "helios_net_peak": 165.4,
+      "helios_snr": 102.5767255052754,
+      "helios_class": "MODERATE",
+      "goes_class_assoc": "None",
+      "goes_diff_min": NaN,
+      "category": "Microflare / HEL1OS Only"
+    },
+    {
+      "helios_date": 20240510,
+      "helios_event_id": 19,
+      "helios_peak_utc": "2024-05-10 11:46:10",
+      "helios_net_peak": 132.3,
+      "helios_snr": 101.46946802450712,
+      "helios_class": "MODERATE",
+      "goes_class_assoc": "None",
+      "goes_diff_min": NaN,
+      "category": "Microflare / HEL1OS Only"
+    },
+    {
+      "helios_date": 20240510,
+      "helios_event_id": 23,
+      "helios_peak_utc": "2024-05-10 13:48:54",
+      "helios_net_peak": 172.4,
+      "helios_snr": 136.29416715325715,
+      "helios_class": "MODERATE",
+      "goes_class_assoc": "None",
+      "goes_diff_min": NaN,
+      "category": "Microflare / HEL1OS Only"
+    },
+    {
+      "helios_date": 20240510,
+      "helios_event_id": 30,
+      "helios_peak_utc": "2024-05-10 22:45:41",
+      "helios_net_peak": 160.2,
+      "helios_snr": 61.43389560667437,
+      "helios_class": "MODERATE",
+      "goes_class_assoc": "None",
+      "goes_diff_min": NaN,
+      "category": "Microflare / HEL1OS Only"
+    },
+    {
+      "helios_date": 20240511,
+      "helios_event_id": 12,
+      "helios_peak_utc": "2024-05-11 12:58:17",
+      "helios_net_peak": 183.3,
+      "helios_snr": 49.522456750728125,
+      "helios_class": "MODERATE",
+      "goes_class_assoc": "None",
+      "goes_diff_min": NaN,
+      "category": "Microflare / HEL1OS Only"
+    },
+    {
+      "helios_date": 20240512,
+      "helios_event_id": 5,
+      "helios_peak_utc": "2024-05-12 02:59:24",
+      "helios_net_peak": 51.1,
+      "helios_snr": 30.00695321720135,
+      "helios_class": "WEAK",
+      "goes_class_assoc": "None",
+      "goes_diff_min": NaN,
+      "category": "Microflare / HEL1OS Only"
+    }
+  ]
+}
